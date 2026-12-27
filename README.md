@@ -19,6 +19,12 @@ A link, screenshot or company set to `null` is a placeholder. The dev server and
 builds show it as a dashed "To add: ..." badge; the published site (the push to `main`)
 leaves it out until it is filled in.
 
+## The project island
+
+`public/world/index.html`, served at `/world/`, is a small pixel world with one house per project,
+opened by the button in the Projects section. It is a generated file: after editing a project, run
+`node world-art/build.mjs` and commit the result. See `world-art/README.md`.
+
 ## Images
 
 The original screenshots and the avatar live in `src/assets/source/`. `npm run images`

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+    <title>Project island · Apurba Adhikary</title>
+    <link rel="canonical" href="https://itsapurba.github.io/world/" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // The same theme choice as the portfolio, before first paint.
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch (e) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <meta name="description" content="A small pixel island to walk around: each house is one of Apurba Adhikary's projects." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%232a6cab' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23efd598' d='M1 4h6v2H1z'/%3E%3Cpath fill='%237dbb57' d='M2 3h4v2H2z'/%3E%3C/svg%3E" />
+    <style>
+/*STYLE*/
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#projects">Skip to the project list</a>
+    <header class="bar">
+      <a class="back" href="/#projects"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7" /></svg>Back to portfolio</a>
+      <h1>Project island</h1>
+    </header>
+    <main>
+      <section id="stage" aria-label="Pixel island">
+        <canvas id="world" tabindex="0" role="application" aria-label="Walk around the island with the arrow keys or W A S D. The same projects are listed below."></canvas>
+        <p id="hint">Walk with the arrow keys or WASD</p>
+        <div id="stick" hidden><i></i></div>
+        <div id="card" hidden>
+          <button type="button" aria-label="Close">×</button>
+          <h2></h2>
+          <p></p>
+          <a target="_blank" rel="noopener noreferrer">Live site <span aria-hidden="true">↗</span></a>
+        </div>
+        <p id="live" class="sr" aria-live="polite"></p>
+        <noscript><p class="nojs">The island needs JavaScript. The projects are listed below.</p></noscript>
+      </section>
+      <section id="projects" tabindex="-1" aria-labelledby="list-title">
+        <h2 id="list-title">The same projects as a list</h2>
+        <ul>
+<!--LIST-->
+        </ul>
+        <p class="note">Every house, tree and wave here is pixel art drawn with code.</p>
+      </section>
+    </main>
+    <script>
+/*SCRIPT*/
+    </script>
+  </body>
+</html>

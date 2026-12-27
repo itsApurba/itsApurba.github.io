@@ -161,6 +161,23 @@ describe("portfolio page", () => {
     }
   });
 
+  it("opens the island from one plain link in Projects and loads nothing of it", () => {
+    expect(html.match(/\/world\//g)).toHaveLength(1);
+    const section = html.slice(html.indexOf('id="projects"'), html.indexOf('id="contact"'));
+    expect(section).toMatch(/<a class="button" href="\/world\/">.*?Explore my projects as an island<\/a>/);
+  });
+
+  it("shows the same projects on the island page (if this fails, run: node world-art/build.mjs)", () => {
+    const island = readFileSync(new URL("../public/world/index.html", import.meta.url), "utf8");
+    const embedded = JSON.parse(island.match(/const PROJECTS=(.*);/)[1]);
+    expect(embedded.length).toBeGreaterThan(0);
+    for (const { id, ...shown } of embedded) {
+      const { name, tagline, live } = projects.find((p) => p.id === id);
+      expect(shown).toEqual({ name, tagline, live });
+    }
+    expect(island.match(/<li><a href=/g)).toHaveLength(projects.length);
+  });
+
   it("links GitHub, LinkedIn and email", () => {
     expect(html).toContain(`href="${links.github}"`);
     expect(html).toContain(`href="${links.linkedin}"`);
