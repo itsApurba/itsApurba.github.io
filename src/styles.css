@@ -483,6 +483,20 @@ ol {
 
 /* Projects */
 
+/* A plain link to the island page; nothing of it loads here. */
+.projects__island {
+  margin-bottom: 20px;
+}
+
+.projects__island .button {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.projects__island .button:hover {
+  background: var(--accent-soft);
+}
+
 .projects__grid {
   display: grid;
   gap: 20px;

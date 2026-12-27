@@ -70,6 +70,12 @@ export const MoonIcon = (props) => (
   </Stroke>
 );
 
+export const IslandIcon = (props) => (
+  <Stroke {...props}>
+    <path d="M12 8c1 4 1 7 0 10M12 8c-2-3-5-3-7 0M12 8c2-3 5-3 7 0M12 8c-3 0-5 2-5 5M12 8c3 0 5 2 5 5M3 21c3-4 15-4 18 0Z" />
+  </Stroke>
+);
+
 export const PinIcon = (props) => (
   <Stroke {...props}>
     <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />

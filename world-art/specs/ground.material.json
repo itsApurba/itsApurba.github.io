@@ -1,0 +1,266 @@
+{
+ "schema": "codeart2d.material_spec.v1",
+ "tile_size": 8,
+ "variants": 8,
+ "seed": 21,
+ "materials": {
+  "water": {
+   "ramp": [
+    "#2a6cab",
+    "#3b8cc4",
+    "#5fb8da",
+    "#b8ebee"
+   ],
+   "walkable": false,
+   "texture": {
+    "base": 0,
+    "marks": [
+     {
+      "rows": [
+       "11"
+      ]
+     },
+     {
+      "rows": [
+       "1"
+      ]
+     }
+    ],
+    "marks_per_tile": [
+     0,
+     1
+    ]
+   },
+   "shadow": {
+    "colors": [
+     "#5c4238",
+     "#8a6547"
+    ],
+    "from": [
+     "grass",
+     "path"
+    ]
+   }
+  },
+  "sand": {
+   "ramp": [
+    "#c9a066",
+    "#e0bd7d",
+    "#efd598",
+    "#f9e8b8"
+   ],
+   "texture": {
+    "base": 2,
+    "marks": [
+     {
+      "rows": [
+       "1"
+      ],
+      "weight": 3
+     },
+     {
+      "rows": [
+       "3"
+      ],
+      "weight": 3
+     },
+     {
+      "rows": [
+       "33"
+      ],
+      "weight": 1
+     },
+     {
+      "rows": [
+       "11"
+      ],
+      "weight": 1
+     }
+    ],
+    "marks_per_tile": [
+     0,
+     1
+    ]
+   },
+   "edge": {
+    "colors": [
+     0,
+     1
+    ],
+    "against": [
+     "water"
+    ]
+   },
+   "shadow": {
+    "colors": [
+     0,
+     1
+    ],
+    "from": [
+     "grass"
+    ]
+   }
+  },
+  "grass": {
+   "ramp": [
+    "#3f7f4a",
+    "#62a650",
+    "#7dbb57",
+    "#93cb62"
+   ],
+   "texture": {
+    "base": 2,
+    "marks": [
+     {
+      "rows": [
+       "1.1",
+       ".1."
+      ],
+      "weight": 2
+     },
+     {
+      "rows": [
+       "3.",
+       ".3"
+      ],
+      "weight": 2
+     },
+     {
+      "rows": [
+       "3"
+      ],
+      "weight": 2
+     },
+     {
+      "rows": [
+       "1"
+      ],
+      "weight": 2
+     }
+    ],
+    "marks_per_tile": [
+     0,
+     1
+    ]
+   },
+   "edge": [
+    {
+     "colors": [
+      0,
+      1
+     ],
+     "against": [
+      "water"
+     ]
+    },
+    {
+     "colors": [
+      1,
+      3
+     ],
+     "against": [
+      "sand",
+      "path"
+     ]
+    }
+   ]
+  },
+  "path": {
+   "ramp": [
+    "#a87a50",
+    "#c99c67",
+    "#dfb982",
+    "#eed3a0"
+   ],
+   "texture": {
+    "base": 2,
+    "marks": [
+     {
+      "rows": [
+       "33",
+       "11"
+      ],
+      "weight": 2
+     },
+     {
+      "rows": [
+       "1"
+      ],
+      "weight": 2
+     },
+     {
+      "rows": [
+       "3"
+      ],
+      "weight": 2
+     }
+    ],
+    "marks_per_tile": [
+     0,
+     1
+    ]
+   },
+   "edge": [
+    {
+     "colors": [
+      1
+     ],
+     "against": [
+      "grass",
+      "sand"
+     ]
+    },
+    {
+     "colors": [
+      0,
+      1
+     ],
+     "against": [
+      "water"
+     ]
+    }
+   ],
+   "shadow": {
+    "colors": [
+     0,
+     1
+    ],
+    "from": [
+     "grass"
+    ]
+   }
+  }
+ },
+ "sets": [
+  {
+   "kind": "wang_corner",
+   "materials": [
+    "water",
+    "sand",
+    "grass"
+   ],
+   "plateau": 2,
+   "wobble": 0.8
+  },
+  {
+   "kind": "wang_corner",
+   "materials": [
+    "sand",
+    "grass",
+    "path"
+   ],
+   "plateau": 2,
+   "wobble": 0.8
+  },
+  {
+   "kind": "wang_corner",
+   "materials": [
+    "water",
+    "grass",
+    "path"
+   ],
+   "plateau": 2,
+   "wobble": 0.8
+  }
+ ]
+}

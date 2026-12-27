@@ -1,0 +1,9 @@
+{"schema": "codeart2d.fx.v1", "canvas": [56, 48], "origin": [28, 32],
+ "palette": {"white": "#ffffff", "cream": "#fff3b0", "gold": "#fbd864", "amber": "#eda63a", "rust": "#e2604d",
+  "d1": "#fbf0d2", "d2": "#ecd6ac", "d3": "#c9ab87"},
+ "effects": [
+  {"id": "step", "durationMs": 360, "impactMs": 0, "seed": 3, "frameMs": 60,
+   "primitives": [{"type": "dust", "colors": ["d1", "d2", "d3"], "origin": [28, 31], "count": 4, "spread": 7, "rise": 6, "drift": 4, "radius": [1, 2.2], "lifeMs": 340}]},
+  {"id": "open", "durationMs": 480, "impactMs": 0, "seed": 11, "frameMs": 60, "ramps": {"hit": ["white", "cream", "gold", "amber"]},
+   "primitives": [{"type": "ring", "ramp": "hit", "radius": [4, 24], "width": [3, 1], "squash": 0.5, "lifeMs": 420},
+    {"type": "sparks", "ramp": "hit", "count": 12, "angle": -90, "spread": 200, "speed": 62, "lifeMs": 420, "length": 4, "gravity": 70}]}]}
